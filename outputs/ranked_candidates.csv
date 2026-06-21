@@ -1,7 +1,7 @@
-candidate_id,score,skill_score,experience_score,career_score,reason
-CAND_0000031,0.5944,0.2222,1.0,0.8,"Vector database expertise (faiss, pinecone), Experience with embeddings, Strong retrieval expertise, Relevant career history, Relevant experience, High recruiter engagement"
-CAND_0000001,0.4133,0.2778,1.0,0.0,"Vector database expertise (milvus), Relevant experience"
-CAND_0000032,0.3437,0.1111,1.0,0.0,"Experience with embeddings, Relevant experience"
-CAND_0000043,0.323,0.1111,1.0,0.0,Relevant experience
-CAND_0000038,0.0095,0.0556,1.0,0.0,"Vector database expertise (weaviate), Relevant experience"
-CAND_0000015,0.0067,0.0556,1.0,0.0,"Vector database expertise (qdrant), Relevant experience"
+candidate_id,score,skill_score,experience_score,career_score,reason,rank
+CAND_0000031,0.5944,0.2222,1.0,0.8,"Vector database expertise (faiss, pinecone), Experience with embeddings, Strong retrieval expertise, Relevant career history, Relevant experience, High recruiter engagement",1
+CAND_0000001,0.4133,0.2778,1.0,0.0,"Vector database expertise (milvus), Relevant experience",2
+CAND_0000032,0.3437,0.1111,1.0,0.0,"Experience with embeddings, Relevant experience",3
+CAND_0000043,0.323,0.1111,1.0,0.0,Relevant experience,4
+CAND_0000038,0.0095,0.0556,1.0,0.0,"Vector database expertise (weaviate), Relevant experience",5
+CAND_0000015,0.0067,0.0556,1.0,0.0,"Vector database expertise (qdrant), Relevant experience",6

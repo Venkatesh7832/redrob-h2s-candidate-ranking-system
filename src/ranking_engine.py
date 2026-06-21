@@ -130,7 +130,10 @@ def rank_candidates(
             retrieval_score,
             career_score
         )
-                
+        
+        for idx, candidate in enumerate(ranked, start=1):
+            candidate["rank"] = idx
+            
         ranked.append({
 
             "candidate_id":
@@ -158,8 +161,7 @@ def rank_candidates(
         reverse=True
     )
     
-    for idx, candidate in enumerate(ranked, start=1):
-        candidate["rank"] = idx
+    
     
     return ranked
 
